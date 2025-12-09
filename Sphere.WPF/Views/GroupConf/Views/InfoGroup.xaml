@@ -1,0 +1,180 @@
+﻿<UserControl x:Class="Sphere.WPF.Views.GroupConf.Views.InfoGroup"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Sphere.WPF.Views.GroupConf.Views"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <PathGeometry x:Key="AdminUserIcon" Figures="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M12,6A3,3 0 0,1 15,9A3,3 0 0,1 12,12A3,3 0 0,1 9,9A3,3 0 0,1 12,6M12,13C14.67,13 20,14.33 20,17V18H4V17C4,14.33 9.33,13 12,13Z"/>
+        <PathGeometry x:Key="AddAdminUserIcon" Figures="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M19,11C19,15.11 15.96,18.91 12,20.5C8.04,18.91 5,15.11 5,11V6.3L12,3.2L19,6.3V11M12,6A3,3 0 0,0 9,9A3,3 0 0,0 12,12A3,3 0 0,0 15,9A3,3 0 0,0 12,6M12,13C9.33,13 4,14.33 4,17V18H20V17C20,14.33 14.67,13 12,13Z"/>
+        <PathGeometry x:Key="AddUserIcon" Figures="M15,12C17.21,12 19,10.21 19,8C19,5.79 17.21,4 15,4C12.79,4 11,5.79 11,8C11,10.21 12.79,12 15,12M6,10V7H4V10H1V12H4V15H6V12H9V10H6M15,14C12.33,14 7,15.33 7,18V20H23V18C23,15.33 17.67,14 15,14Z"/>
+    </UserControl.Resources>
+
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" Margin="15,12">
+            <TextBlock Text="Información del Grupo" FontSize="18" FontWeight="SemiBold" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+        </Grid>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Hidden">
+            <StackPanel Margin="20,10,20,20">
+                <StackPanel.Resources>
+                    <Style TargetType="FrameworkElement">
+                        <Setter Property="Margin" Value="0,0,0,20"/>
+                    </Style>
+                </StackPanel.Resources>
+
+                <Ellipse Width="110" Height="110" Stroke="LightGray" StrokeThickness="1.5" HorizontalAlignment="Center" >
+                    <Ellipse.Effect>
+                        <DropShadowEffect BlurRadius="8" ShadowDepth="2" Opacity="0.25"/>
+                    </Ellipse.Effect>
+                    <Ellipse.Fill>
+                        <ImageBrush ImageSource="{Binding ImagenRuta}" Stretch="UniformToFill"/>
+                    </Ellipse.Fill>
+                </Ellipse>
+
+                <TextBlock Text="{Binding NombreGrupo}" FontSize="22" FontWeight="Bold" HorizontalAlignment="Center" TextAlignment="Center"/>
+                <TextBlock Text="{Binding UltimaConexion}" FontSize="13" Foreground="Gray" HorizontalAlignment="Center"/>
+
+                <StackPanel>
+                    <TextBlock Text="Media, Enlaces y Docs" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                    <UniformGrid Columns="3" Rows="2" Margin="0,0,0,20">
+                        <Border Style="{StaticResource MediaPreviewStyle}"/>
+                        <Border Style="{StaticResource MediaPreviewStyle}"/>
+                        <Border Style="{StaticResource MediaPreviewStyle}"/>
+                        <Border Style="{StaticResource MediaPreviewStyle}"/>
+                        <Border Style="{StaticResource MediaPreviewStyle}"/>
+                        <Border Style="{StaticResource MediaPreviewStyle}"/>
+                    </UniformGrid>
+                </StackPanel>
+
+                <StackPanel>
+                    <TextBlock Text="Integrantes" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                    <Button Style="{StaticResource IconButtonStyle}" 
+            HorizontalAlignment="Right"
+            Command="{Binding MostrarAddMembersViewCommand}"
+            ToolTip="Añadir integrante"
+            Visibility="{Binding UsuarioActualEsAdmin, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <Path Data="{StaticResource AddUserIcon}" Fill="#555" Width="20" Height="20" Stretch="Uniform"/>
+                    </Button>
+                    <ItemsControl ItemsSource="{Binding Integrantes}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border Background="#F5F5F5" CornerRadius="20" Padding="8,8,15,8" Margin="0,0,0,7">
+                                    <Grid VerticalAlignment="Center">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto"/>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <Grid Grid.Column="0" Width="35" Height="35" Margin="0,0,12,0">
+                                            <Ellipse Stroke="Gray" StrokeThickness="0.5">
+                                                <Ellipse.Fill>
+                                                    <ImageBrush ImageSource="{Binding ImagenRuta}" Stretch="UniformToFill"/>
+                                                </Ellipse.Fill>
+                                            </Ellipse>
+                                            <Ellipse Width="12" Height="12" Fill="{Binding Status.DisplayColor}" Stroke="White" StrokeThickness="1.5"
+                                                 HorizontalAlignment="Right" VerticalAlignment="Bottom"
+                                                 Visibility="{Binding Status, Converter={StaticResource NullToVisibilityConverter}}"/>
+                                        </Grid>
+
+                                        <TextBlock Grid.Column="1" Text="{Binding Nombre}" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center"/>
+
+                                        <TextBlock Grid.Column="2" Text="{Binding Rol}" FontSize="12" FontWeight="SemiBold" Foreground="Green"
+                                               VerticalAlignment="Center" Visibility="{Binding EsAdmin, Converter={StaticResource BoolToVisibilityConverter}}"
+                                               Margin="10,0"/>
+
+                                        <Button Grid.Column="3"
+                                            Command="{Binding DataContext.CambiarEstadoAdminCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}"
+                                            CommandParameter="{Binding}"
+                                            Width="30" Height="30">
+                                            <Button.Style>
+                                                <Style TargetType="Button" BasedOn="{StaticResource IconButtonStyle}">
+                                                    <Setter Property="Visibility" Value="Collapsed"/>
+                                                    <Setter Property="ToolTip" Value="Hacer administrador"/>
+                                                    <Style.Triggers>
+                                                        <DataTrigger Binding="{Binding EsAdmin}" Value="True">
+                                                            <Setter Property="ToolTip" Value="Quitar administrador"/>
+                                                        </DataTrigger>
+                                                        <MultiDataTrigger>
+                                                            <MultiDataTrigger.Conditions>
+                                                                <Condition Binding="{Binding DataContext.UsuarioActualEsAdmin, RelativeSource={RelativeSource AncestorType=ItemsControl}}" Value="True"/>
+                                                                <Condition Binding="{Binding EsUsuarioActual}" Value="False"/>
+                                                            </MultiDataTrigger.Conditions>
+                                                            <Setter Property="Visibility" Value="Visible"/>
+                                                        </MultiDataTrigger>
+                                                    </Style.Triggers>
+                                                </Style>
+                                            </Button.Style>
+                                            <Path Fill="#555" Width="16" Height="16" Stretch="Uniform">
+                                                <Path.Style>
+                                                    <Style TargetType="Path">
+                                                        <Setter Property="Data" Value="{StaticResource AdminUserIcon}"/>
+                                                        <Setter Property="Stroke" Value="#555"/>
+                                                        <Setter Property="StrokeThickness" Value="1.5"/>
+                                                        <Style.Triggers>
+                                                            <DataTrigger Binding="{Binding EsAdmin}" Value="True">
+                                                                <Setter Property="Data" Value="{StaticResource AddAdminUserIcon}"/>
+                                                                <Setter Property="StrokeThickness" Value="0"/>
+                                                            </DataTrigger>
+                                                        </Style.Triggers>
+                                                    </Style>
+                                                </Path.Style>
+                                            </Path>
+                                        </Button>
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <StackPanel Orientation="Vertical"/>
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                    </ItemsControl>
+                </StackPanel>
+
+                <StackPanel>
+                    <StackPanel Visibility="{Binding IsInEditMode, Converter={StaticResource InvertedBoolToVisibilityConverter}}">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Grid.Column="0" Text="Descripción" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/>
+
+                            <Button Grid.Column="1" Style="{StaticResource IconButtonStyle}" 
+                                Command="{Binding ActivarModoEdicionCommand}" ToolTip="Editar descripción"
+                                Visibility="{Binding UsuarioActualEsAdmin, Converter={StaticResource BoolToVisibilityConverter}}">
+                                <Path Data="{StaticResource PencilIcon}" Fill="#555" Width="14" Height="14" Stretch="Uniform"/>
+                            </Button>
+                        </Grid>
+                        <TextBlock Text="{Binding InfoGrupo}" FontSize="14" Foreground="Gray" TextWrapping="Wrap" Margin="0,5,0,0"/>
+                    </StackPanel>
+
+                    <StackPanel Visibility="{Binding IsInEditMode, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <TextBlock Text="Descripción" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,5"/>
+
+                        <TextBox Text="{Binding DescripcionEditada, UpdateSourceTrigger=PropertyChanged}"
+                             AcceptsReturn="True" TextWrapping="Wrap" MinHeight="60" MaxLength="200"
+                             Style="{StaticResource ModernTextBox}"/>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+                            <Button Content="Guardar" Command="{Binding GuardarDescripcionAsyncCommand}" Style="{StaticResource PrimaryButtonStyle}"/>
+                            <Button Content="Cancelar" Command="{Binding CancelarEdicionCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="10,0,0,0"/>
+                        </StackPanel>
+                    </StackPanel>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+
+</UserControl>

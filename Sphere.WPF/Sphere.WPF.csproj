@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\Img\cerrar.png" />
+    <None Remove="Assets\Img\contacto.jpg" />
+    <None Remove="Assets\Img\contacto2.jpg" />
+    <None Remove="Assets\Img\maximizar.png" />
+    <None Remove="Assets\Img\minimizar.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\Img\cerrar.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Img\contacto.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Img\contacto2.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Img\maximizar.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Img\minimizar.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SharpVectors.Wpf" Version="1.8.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sphere.Application\Sphere.Application.csproj" />
+    <ProjectReference Include="..\Sphere.Core\Sphere.Core.csproj" />
+    <ProjectReference Include="..\Sphere.Infrastructure\Sphere.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

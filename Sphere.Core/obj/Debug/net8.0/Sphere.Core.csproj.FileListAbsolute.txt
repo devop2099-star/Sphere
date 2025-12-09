@@ -1,0 +1,12 @@
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\bin\Debug\net8.0\Sphere.Core.deps.json
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\bin\Debug\net8.0\Sphere.Core.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\bin\Debug\net8.0\Sphere.Core.pdb
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\obj\Debug\net8.0\Sphere.Core.csproj.AssemblyReference.cache
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\obj\Debug\net8.0\Sphere.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\obj\Debug\net8.0\Sphere.Core.AssemblyInfoInputs.cache
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\obj\Debug\net8.0\Sphere.Core.AssemblyInfo.cs
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\obj\Debug\net8.0\Sphere.Core.csproj.CoreCompileInputs.cache
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\obj\Debug\net8.0\Sphere.Core.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\obj\Debug\net8.0\refint\Sphere.Core.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\obj\Debug\net8.0\Sphere.Core.pdb
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Core\obj\Debug\net8.0\ref\Sphere.Core.dll

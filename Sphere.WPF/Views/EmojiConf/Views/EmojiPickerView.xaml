@@ -1,0 +1,36 @@
+﻿<UserControl x:Class="Sphere.WPF.Views.EmojiConf.Views.EmojiPickerView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Sphere.WPF.Views.EmojiConf.Views"
+             xmlns:svgc="http://sharpvectors.codeplex.com/svgc/"
+             xmlns:vm="clr-namespace:Sphere.WPF.Views.EmojiConf.ViewModels"
+             mc:Ignorable="d" 
+             d:DataContext="{d:DesignInstance Type=vm:EmojiPickerViewModel, IsDesignTimeCreatable=True}"
+             Width="320" Height="250">
+
+    <Grid Background="#EDEDED">
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="5">
+            <ItemsControl ItemsSource="{Binding Emojis}">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <UniformGrid Columns="10"/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Button Style="{StaticResource FlatButtonStyle}"
+                        ToolTip="{Binding EmojiCharacter}"
+                        Command="{Binding DataContext.SeleccionarEmojiCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                        CommandParameter="{Binding}"
+                        Margin="1">
+                            <svgc:SvgViewbox SvgSource="{Binding FilePath}" Width="24" Height="24"/>
+                        </Button>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+    </Grid>
+    
+</UserControl>

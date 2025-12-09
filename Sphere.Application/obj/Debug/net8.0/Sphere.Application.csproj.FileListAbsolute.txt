@@ -1,0 +1,15 @@
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\bin\Debug\net8.0\Sphere.Application.deps.json
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\bin\Debug\net8.0\Sphere.Application.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\bin\Debug\net8.0\Sphere.Application.pdb
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\bin\Debug\net8.0\Sphere.Core.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\bin\Debug\net8.0\Sphere.Core.pdb
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\obj\Debug\net8.0\Sphere.Application.csproj.AssemblyReference.cache
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\obj\Debug\net8.0\Sphere.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\obj\Debug\net8.0\Sphere.Application.AssemblyInfoInputs.cache
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\obj\Debug\net8.0\Sphere.Application.AssemblyInfo.cs
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\obj\Debug\net8.0\Sphere.Application.csproj.CoreCompileInputs.cache
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\obj\Debug\net8.0\Sphere.A.F473D13A.Up2Date
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\obj\Debug\net8.0\Sphere.Application.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\obj\Debug\net8.0\refint\Sphere.Application.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\obj\Debug\net8.0\Sphere.Application.pdb
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Application\obj\Debug\net8.0\ref\Sphere.Application.dll

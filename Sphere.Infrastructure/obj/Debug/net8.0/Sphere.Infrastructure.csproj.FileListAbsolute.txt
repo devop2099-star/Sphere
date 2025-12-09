@@ -1,0 +1,17 @@
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\bin\Debug\net8.0\Sphere.Infrastructure.deps.json
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\bin\Debug\net8.0\Sphere.Infrastructure.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\bin\Debug\net8.0\Sphere.Infrastructure.pdb
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\bin\Debug\net8.0\Sphere.Application.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\bin\Debug\net8.0\Sphere.Core.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\bin\Debug\net8.0\Sphere.Application.pdb
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\bin\Debug\net8.0\Sphere.Core.pdb
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\obj\Debug\net8.0\Sphere.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\obj\Debug\net8.0\Sphere.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\obj\Debug\net8.0\Sphere.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\obj\Debug\net8.0\Sphere.Infrastructure.AssemblyInfo.cs
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\obj\Debug\net8.0\Sphere.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\obj\Debug\net8.0\Sphere.I.3D81559C.Up2Date
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\obj\Debug\net8.0\Sphere.Infrastructure.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\obj\Debug\net8.0\refint\Sphere.Infrastructure.dll
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\obj\Debug\net8.0\Sphere.Infrastructure.pdb
+C:\Users\RRHH\source\repos\Spherenew\Sphere.Infrastructure\obj\Debug\net8.0\ref\Sphere.Infrastructure.dll

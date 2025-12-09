@@ -1,0 +1,522 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{183F5C7D-93AB-4705-9471-02B7D94667ED}|Sphere.Infrastructure\\Sphere.Infrastructure.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.infrastructure\\externalservices\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{183F5C7D-93AB-4705-9471-02B7D94667ED}|Sphere.Infrastructure\\Sphere.Infrastructure.csproj|solutionrelative:sphere.infrastructure\\externalservices\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\contactconf\\views\\contactoview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\contactconf\\views\\contactoview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\contactconf\\views\\infocontact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\contactconf\\views\\infocontact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\contactconf\\views\\contactoview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\contactconf\\views\\contactoview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\chatsphere.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\chatsphere.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\profileconf\\views\\userprofilemenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\profileconf\\views\\userprofilemenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\contactconf\\views\\infocontact.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\contactconf\\views\\infocontact.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\groupconf\\views\\creategroupview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\groupconf\\views\\creategroupview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\groupconf\\views\\creategroupview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\groupconf\\views\\creategroupview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\groupconf\\views\\infogroup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\groupconf\\views\\infogroup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\groupconf\\views\\infogroup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\groupconf\\views\\infogroup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\profileconf\\views\\userprofilemenu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\profileconf\\views\\userprofilemenu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\whatsappconf\\views\\whatsappconfig.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\whatsappconf\\views\\whatsappconfig.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\whatsappconf\\views\\whatsappconfig.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\whatsappconf\\views\\whatsappconfig.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\chatconf\\views\\messagesphere.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\chatconf\\views\\messagesphere.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\chatconf\\views\\messagelistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\chatconf\\views\\messagelistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\chatconf\\views\\messagelistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\chatconf\\views\\messagelistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\chatconf\\views\\messageinputview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\chatconf\\views\\messageinputview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\emojiconf\\views\\emojipickerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\emojiconf\\views\\emojipickerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\chatconf\\views\\chatdetailview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\chatconf\\views\\chatdetailview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\views\\asignarcontact\\filtercontact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\views\\asignarcontact\\filtercontact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|c:\\users\\rrhh\\source\\repos\\spherenew\\sphere.wpf\\viewmodels\\mainchatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A64A793-C9B2-4694-A05C-AC6EC98ECDC4}|Sphere.WPF\\Sphere.WPF.csproj|solutionrelative:sphere.wpf\\viewmodels\\mainchatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 91,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T14:24:48.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactoView.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ContactConf\\Views\\ContactoView.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ContactConf\\Views\\ContactoView.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ContactConf\\Views\\ContactoView.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ContactConf\\Views\\ContactoView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T15:00:00.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ContactoView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ContactConf\\Views\\ContactoView.xaml.cs",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ContactConf\\Views\\ContactoView.xaml.cs",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ContactConf\\Views\\ContactoView.xaml.cs",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ContactConf\\Views\\ContactoView.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAywA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:37:51.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.Infrastructure\\ExternalServices\\ApiClient.cs",
+              "RelativeDocumentMoniker": "Sphere.Infrastructure\\ExternalServices\\ApiClient.cs",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.Infrastructure\\ExternalServices\\ApiClient.cs",
+              "RelativeToolTip": "Sphere.Infrastructure\\ExternalServices\\ApiClient.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:44:35.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatSphere.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatSphere.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ChatSphere.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatSphere.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ChatSphere.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T14:56:25.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InfoContact.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ContactConf\\Views\\InfoContact.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ContactConf\\Views\\InfoContact.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ContactConf\\Views\\InfoContact.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ContactConf\\Views\\InfoContact.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T15:00:10.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserProfileMenu.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ProfileConf\\Views\\UserProfileMenu.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ProfileConf\\Views\\UserProfileMenu.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ProfileConf\\Views\\UserProfileMenu.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ProfileConf\\Views\\UserProfileMenu.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T15:34:03.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateGroupView.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\GroupConf\\Views\\CreateGroupView.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\GroupConf\\Views\\CreateGroupView.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\GroupConf\\Views\\CreateGroupView.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\GroupConf\\Views\\CreateGroupView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T15:04:19.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InfoContact.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ContactConf\\Views\\InfoContact.xaml.cs",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ContactConf\\Views\\InfoContact.xaml.cs",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ContactConf\\Views\\InfoContact.xaml.cs",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ContactConf\\Views\\InfoContact.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:34:30.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\App.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\App.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\App.xaml",
+              "RelativeToolTip": "Sphere.WPF\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T15:38:30.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateGroupView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\GroupConf\\Views\\CreateGroupView.xaml.cs",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\GroupConf\\Views\\CreateGroupView.xaml.cs",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\GroupConf\\Views\\CreateGroupView.xaml.cs",
+              "RelativeToolTip": "Sphere.WPF\\Views\\GroupConf\\Views\\CreateGroupView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:15:46.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InfoGroup.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\GroupConf\\Views\\InfoGroup.xaml.cs",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\GroupConf\\Views\\InfoGroup.xaml.cs",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\GroupConf\\Views\\InfoGroup.xaml.cs",
+              "RelativeToolTip": "Sphere.WPF\\Views\\GroupConf\\Views\\InfoGroup.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:34:15.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserProfileMenu.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ProfileConf\\Views\\UserProfileMenu.xaml.cs",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ProfileConf\\Views\\UserProfileMenu.xaml.cs",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ProfileConf\\Views\\UserProfileMenu.xaml.cs",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ProfileConf\\Views\\UserProfileMenu.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:34:01.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WhatsappConfig.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\WhatsappConf\\Views\\WhatsappConfig.xaml.cs",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\WhatsappConf\\Views\\WhatsappConfig.xaml.cs",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\WhatsappConf\\Views\\WhatsappConfig.xaml.cs",
+              "RelativeToolTip": "Sphere.WPF\\Views\\WhatsappConf\\Views\\WhatsappConfig.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:33:48.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MessageListView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatConf\\Views\\MessageListView.xaml.cs",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ChatConf\\Views\\MessageListView.xaml.cs",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatConf\\Views\\MessageListView.xaml.cs",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ChatConf\\Views\\MessageListView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:29:19.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InfoGroup.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\GroupConf\\Views\\InfoGroup.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\GroupConf\\Views\\InfoGroup.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\GroupConf\\Views\\InfoGroup.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\GroupConf\\Views\\InfoGroup.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T15:04:07.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmojiPickerView.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\EmojiConf\\Views\\EmojiPickerView.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\EmojiConf\\Views\\EmojiPickerView.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\EmojiConf\\Views\\EmojiPickerView.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\EmojiConf\\Views\\EmojiPickerView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T15:21:57.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ChatDetailView.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatConf\\Views\\ChatDetailView.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ChatConf\\Views\\ChatDetailView.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatConf\\Views\\ChatDetailView.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ChatConf\\Views\\ChatDetailView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T15:05:34.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MessageSphere.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatConf\\Views\\MessageSphere.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ChatConf\\Views\\MessageSphere.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatConf\\Views\\MessageSphere.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ChatConf\\Views\\MessageSphere.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T15:06:14.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WhatsappConfig.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\WhatsappConf\\Views\\WhatsappConfig.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\WhatsappConf\\Views\\WhatsappConfig.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\WhatsappConf\\Views\\WhatsappConfig.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\WhatsappConf\\Views\\WhatsappConfig.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T14:48:37.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MessageInputView.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatConf\\Views\\MessageInputView.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ChatConf\\Views\\MessageInputView.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatConf\\Views\\MessageInputView.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ChatConf\\Views\\MessageInputView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T15:05:51.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MessageListView.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatConf\\Views\\MessageListView.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\ChatConf\\Views\\MessageListView.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\ChatConf\\Views\\MessageListView.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\ChatConf\\Views\\MessageListView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T15:06:02.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "filterContact.xaml",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\AsignarContact\\filterContact.xaml",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\AsignarContact\\filterContact.xaml",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\AsignarContact\\filterContact.xaml",
+              "RelativeToolTip": "Sphere.WPF\\Views\\AsignarContact\\filterContact.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T14:53:11.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Sphere.WPF\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Sphere.WPF\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:46:51.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainChatViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\ViewModels\\MainChatViewModel.cs",
+              "RelativeDocumentMoniker": "Sphere.WPF\\ViewModels\\MainChatViewModel.cs",
+              "ToolTip": "C:\\Users\\RRHH\\source\\repos\\Spherenew\\Sphere.WPF\\ViewModels\\MainChatViewModel.cs",
+              "RelativeToolTip": "Sphere.WPF\\ViewModels\\MainChatViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:00:23.564Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 309,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{be4d7042-ba3f-11d2-840e-00c04f9902c1}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{605322a2-17ae-43f4-b60f-766556e46c87}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{28836128-fc2c-11d2-a433-00c04f72d18a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ecb7191a-597b-41f5-9843-03a4cf275dde}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Sphere.Application/Sphere.Application.csproj" />
+  <Project Path="Sphere.Core/Sphere.Core.csproj" />
+  <Project Path="Sphere.Infrastructure/Sphere.Infrastructure.csproj" />
+  <Project Path="Sphere.WPF/Sphere.WPF.csproj" />
+</Solution>

@@ -1,0 +1,132 @@
+﻿<Window x:Class="Sphere.WPF.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Sphere.WPF.Controls"
+        xmlns:profileViews="clr-namespace:Sphere.WPF.Views.ProfileConf.Views"  
+        mc:Ignorable="d"
+        x:Name="mainWindow"
+        AllowsTransparency="True"
+        Background="Transparent"
+        FontSize="15"
+        Height="700" Width="1200"
+        ResizeMode="NoResize"
+        Title="Nx Sphere" 
+        WindowStyle="None"
+        WindowStartupLocation="CenterScreen">
+
+    <Border x:Name="MainBorder"
+    CornerRadius="30"
+    Background="White"
+    SnapsToDevicePixels="True"
+    Padding="0">
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <local:TopBarControl HorizontalAlignment="Right"
+             VerticalAlignment="Top"/>
+
+
+            <Grid Grid.Row="1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition x:Name="MenuColumn" Width="90"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Border x:Name="SideMenu"
+                Background="White"
+                CornerRadius="25"
+                Margin="20,3,20,28"
+                Grid.Column="0"
+                SnapsToDevicePixels="True"
+                Effect="{DynamicResource ShadowEffect}">
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <Button x:Name="btnProfile"
+                    Grid.Row="0"
+                    ToolTip="Ver Perfil"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Margin="0,20,0,10"
+                      Click="btnProfile_Click">
+                            <Button.Style>
+                                <Style TargetType="Button">
+                                    <Setter Property="Background" Value="Transparent"/>
+                                    <Setter Property="BorderThickness" Value="0"/>
+                                    <Setter Property="Template">
+                                        <Setter.Value>
+                                            <ControlTemplate TargetType="Button">
+                                                <ContentPresenter/>
+                                            </ControlTemplate>
+                                        </Setter.Value>
+                                    </Setter>
+                                </Style>
+                            </Button.Style>
+
+                            <Ellipse Width="40" Height="40">
+                                <Ellipse.Fill>
+                                    <ImageBrush ImageSource="/Assets/Img/contacto2.jpg" Stretch="UniformToFill"/>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </Button>
+
+                        <StackPanel Grid.Row="1"
+                            VerticalAlignment="Center"
+                            HorizontalAlignment="Center">
+
+                            <Button  ToolTip="Chat"
+                            x:Name="btnChat"
+                            Click="btnChat_Click"
+                            Background="Transparent"
+                            Style="{StaticResource IconButtonStyle}">
+                                <Path Data="{StaticResource settings}" Fill="#041a23" Width="20" Height="20" Stretch="Uniform"/>
+                            </Button>
+
+                            <Rectangle Height="20" Fill="Transparent"/>
+
+                            <Button ToolTip="Ficha"  Click="btnConfigWsp_Click"
+                               Style="{StaticResource IconButtonStyle}">
+                                <Path Data="{StaticResource gallery}" Fill="#041a23" Width="20" Height="20" Stretch="Uniform"/>
+                            </Button>
+                            <Rectangle Height="20" Fill="Transparent"/>
+
+                            <Button ToolTip="Contactos"  Click="btnAddContacts_Click"
+                            Style="{StaticResource IconButtonStyle}">
+                                <Path Data="{StaticResource clearchat}" Fill="#041a23" Width="20" Height="20" Stretch="Uniform"/>
+                            </Button>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+
+                <Grid x:Name="MainContentArea"
+              Background="White"
+              Grid.Column="1"
+              Margin="0,10,10,15">
+                    <ContentControl x:Name="ContentPresenter" Content="{Binding MyChatSphereView}" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" />
+                </Grid>
+
+                <Popup x:Name="ProfilePopup"
+               PlacementTarget="{Binding ElementName=btnProfile}"
+               Placement="Right"
+               AllowsTransparency="True"
+               StaysOpen="False"
+               HorizontalOffset="15"
+               VerticalOffset="-20">
+                    <profileViews:UserProfileMenu x:Name="UserProfileMenuControl"/>
+                </Popup>
+            </Grid>
+        </Grid>
+    </Border>
+
+</Window>

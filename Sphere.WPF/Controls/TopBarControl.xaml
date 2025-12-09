@@ -1,0 +1,160 @@
+﻿<UserControl x:Class="Sphere.WPF.Controls.TopBarControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Sphere.WPF.Controls"
+             xmlns:anim="clr-namespace:Sphere.WPF.Animations" 
+             x:Name="TopBar"
+             Width="Auto" Height="35"
+             MouseEnter="TopBar_MouseEnter"
+             MouseLeave="TopBar_MouseLeave"
+             UseLayoutRounding="True"
+             SnapsToDevicePixels="True">
+
+    <UserControl.Resources>
+        <!-- EXPANDIR -->
+        <Storyboard x:Key="ExpandStoryboard">
+            <DoubleAnimation Storyboard.TargetName="Scale"
+                   Storyboard.TargetProperty="ScaleX"
+                   To="1" Duration="0:0:0.3">
+                <DoubleAnimation.EasingFunction>
+                    <CubicEase EasingMode="EaseOut"/>
+                </DoubleAnimation.EasingFunction>
+            </DoubleAnimation>
+            <DoubleAnimation Storyboard.TargetName="Scale"
+                   Storyboard.TargetProperty="ScaleY"
+                   To="1" Duration="0:0:0.3">
+                <DoubleAnimation.EasingFunction>
+                    <CubicEase EasingMode="EaseOut"/>
+                </DoubleAnimation.EasingFunction>
+            </DoubleAnimation>
+
+            <DoubleAnimation Storyboard.TargetName="MainBorder"
+                   Storyboard.TargetProperty="Width"
+                   From="20" To="110" Duration="0:0:0.3"/>
+            <DoubleAnimation Storyboard.TargetName="MainBorder"
+                   Storyboard.TargetProperty="Height"
+                   From="20" To="30" Duration="0:0:0.3"/>
+            <anim:CornerRadiusAnimation Storyboard.TargetName="MainBorder"
+                              Storyboard.TargetProperty="CornerRadius"
+                              From="10" To="15" Duration="0:0:0.3"/>
+
+            <DoubleAnimation Storyboard.TargetName="ButtonPanel"
+                   Storyboard.TargetProperty="Opacity"
+                   To="1" Duration="0:0:0.2" BeginTime="0:0:0.3"/>
+        </Storyboard>
+
+        <!-- CONTRAER -->
+        <Storyboard x:Key="CollapseStoryboard">
+            <DoubleAnimation Storyboard.TargetName="ButtonPanel"
+                   Storyboard.TargetProperty="Opacity"
+                   To="0" Duration="0:0:0.1">
+                <DoubleAnimation.EasingFunction>
+                    <CubicEase EasingMode="EaseOut"/>
+                </DoubleAnimation.EasingFunction>
+            </DoubleAnimation>
+
+            <DoubleAnimation Storyboard.TargetName="MainBorder"
+                   Storyboard.TargetProperty="Width"
+                   From="110" To="20" Duration="0:0:0.3" BeginTime="0:0:0.1"/>
+            <DoubleAnimation Storyboard.TargetName="MainBorder"
+                   Storyboard.TargetProperty="Height"
+                   From="30" To="20" Duration="0:0:0.3" BeginTime="0:0:0.1"/>
+            <anim:CornerRadiusAnimation Storyboard.TargetName="MainBorder"
+                  Storyboard.TargetProperty="CornerRadius"
+                  From="20" To="15" Duration="0:0:0.3" BeginTime="0:0:0.1"/>
+
+
+            <DoubleAnimation Storyboard.TargetName="Scale"
+                   Storyboard.TargetProperty="ScaleX"
+                   To="0.95" Duration="0:0:0.3" BeginTime="0:0:0.1">
+                <DoubleAnimation.EasingFunction>
+                    <CubicEase EasingMode="EaseOut"/>
+                </DoubleAnimation.EasingFunction>
+            </DoubleAnimation>
+            <DoubleAnimation Storyboard.TargetName="Scale"
+                   Storyboard.TargetProperty="ScaleY"
+                   To="0.95" Duration="0:0:0.3" BeginTime="0:0:0.1">
+                <DoubleAnimation.EasingFunction>
+                    <CubicEase EasingMode="EaseOut"/>
+                </DoubleAnimation.EasingFunction>
+            </DoubleAnimation>
+        </Storyboard>
+    </UserControl.Resources>
+
+    <Border x:Name="MainBorder"
+              Width="20"
+              Height="20"
+              Background="#374c5d"
+              CornerRadius="10"
+              SnapsToDevicePixels="True"
+              UseLayoutRounding="True"
+              ClipToBounds="True"
+              HorizontalAlignment="Right"
+              VerticalAlignment="Top"
+              Margin="0,4,15,0"
+              RenderTransformOrigin="1,0.5">
+        <Border.RenderTransform>
+            <ScaleTransform x:Name="Scale" ScaleX="0.95" ScaleY="0.95"/>
+        </Border.RenderTransform>
+
+        <Grid x:Name="ButtonPanel"
+    Opacity="0"
+    HorizontalAlignment="Center"
+    VerticalAlignment="Center"
+    Margin="5,0,5,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Minimizar -->
+            <Button Grid.Column="0"
+          Width="24" Height="24"
+          BorderThickness="0"
+          Background="Transparent"
+          ToolTip="Minimizar"
+          Click="Minimize_Click"
+          UseLayoutRounding="True"
+          SnapsToDevicePixels="True"
+          Style="{StaticResource IconButtonStyle}">
+                <Image Source="/Assets/Img/minimizar.png"
+             Width="10" Height="10"
+             RenderOptions.BitmapScalingMode="HighQuality"/>
+            </Button>
+
+            <!-- Maximizar -->
+            <Button Grid.Column="1"
+          Width="24" Height="24"
+          BorderThickness="0"
+          Background="Transparent"
+          ToolTip="Maximizar"
+          Click="Maximize_Click"
+          UseLayoutRounding="True"
+          SnapsToDevicePixels="True"
+          Style="{StaticResource IconButtonStyle}">
+                <Image Source="/Assets/Img/maximizar.png"
+             Width="10" Height="10"
+             RenderOptions.BitmapScalingMode="HighQuality"/>
+            </Button>
+
+            <!-- Cerrar -->
+            <Button Grid.Column="2"
+          Width="24" Height="24"
+          BorderThickness="0"
+          Background="Transparent"
+          ToolTip="Cerrar"
+          Click="Close_Click"
+          UseLayoutRounding="True"
+          SnapsToDevicePixels="True"
+          Style="{StaticResource IconButtonStyle}">
+                <Image Source="/Assets/Img/cerrar.png"
+             Width="10" Height="10"
+             RenderOptions.BitmapScalingMode="HighQuality"/>
+            </Button>
+        </Grid>
+    </Border>
+    
+</UserControl>
